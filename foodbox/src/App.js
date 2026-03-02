@@ -14,7 +14,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Practiseredux from './Practiseredux'
 import CartPage from './components/Cartpage'
 import Upload from './Uploadf'
-
+import GetDelete from "./header/admidCreated"
 
 const App = () => {
   return (
@@ -49,6 +49,7 @@ const App = () => {
           <Route path='*' element={<h1>Not Found</h1>} />
           <Route path='/cart' element={<CartPage/>}/>
           <Route path='/demo' element={<Upload/>}/>
+          <Route path='/demo2' element={<GetDelete/>}/>
         </Routes>
         <FooterPage />
       </BrowserRouter>

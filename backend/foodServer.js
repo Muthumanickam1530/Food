@@ -1,11 +1,13 @@
 const express = require("express")
 const cors = require("cors")
-
+const dns=require("dns")
 const port = 5030;
 const app = express()
 
 app.use(cors())
 app.use(express.json())
+
+dns.setServers(["1.1.1.1","4.4.8.8"])
 
 //mongodb code
 const { MongoClient, ServerApiVersion, ObjectId } = require('mongodb');
