@@ -1,0 +1,47 @@
+.imges-pro{
+    margin-top: 15px;
+    margin-bottom: 35px;
+    width: 1350px;
+    height: 350px;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    border: none !important;
+    padding: 15px;
+    text-align: center;
+}
+.card-name{
+    font-size: 18px;
+    text-align: center;
+}
+
+.card-price{
+    padding-top: 5px;
+    color: red !important;
+}
+span{
+    padding-left: 5px;
+    text-decoration: line-through !important;
+    color: gray !important;
+}
+.card-button{
+    color: white;
+    background-color: rgb(255, 0, 136);
+    width: 150px;
+    height: 45px;
+    border-radius: 4px;
+    margin-left: 45px;
+    border: none;
+    font-weight: 600;
+    transition: (3.05);
+}
+.card-button:hover{
+    color: gray;
+    
+}

@@ -1,0 +1,126 @@
+.main {
+    background-color: rgb(255, 216, 222);
+    width: 100%;
+    height: auto;
+    color: black;
+    display: flex;
+    padding-top: 60px;
+}
+
+.onee {
+    padding-left: 40px;
+}
+
+.newone {
+    color: red;
+}
+
+.newtwo {
+    color: black;
+}
+
+.key {
+    /* padding-left: 50px; */
+    font-size: 17px;
+    font-family: a;
+    font-weight: 100;
+    text-align: left;
+    width: 95%;
+}
+
+.low {
+    color: gray;
+    font-size: 12px;
+    padding-top: 90px;
+}
+
+/* .navimage2 {
+    width: 50%;
+    height: 50%;
+    border-radius: 90%;
+    margin-left: 50px;
+    background-color: rgb(248, 23, 72);
+}
+.navimage2 img{
+    width: 100% !important;
+} */
+
+.two {
+    padding-left: 110px;
+}
+
+.onee img {
+    width: 70%;
+    padding-left: 70px;
+    padding-bottom: 50px;
+}
+
+
+.three {
+    padding-left: 130px;
+}
+
+.first {
+    padding-bottom: 10px;
+    color: red;
+    font-size: 19px;
+    font-family: a;
+}
+
+.colors {
+    /* padding-top: 60px; */
+    color: red;
+    font-size: 15px;
+    font-family: a;
+}
+
+
+.bt {
+    color: black;
+    background-color: rgb(255, 251, 251);
+    border: 1px solid;
+    font-family: a;
+    width: 180px;
+    height: 45px;
+    font-size: 13px;
+}
+
+.bt1 {
+    font-family: a;
+    width: 100px;
+    height: 45px;
+    font-size: 13px;
+    border: 1px solid;
+}
+
+.bt2 {
+    font-family: a;
+    width: 180px;
+    height: 45px;
+    font-size: 13px;
+    border: 1px solid;
+}
+
+.bt:hover {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+.bt1:hover {
+    background-color: rgb(7, 7, 7);
+    color: white;
+}
+
+.bt2:hover {
+    color: white;
+    background-color: rgb(3, 3, 3);
+}
+
+.logo:hover {
+    background-color: rgb(5, 5, 5);
+    border-radius: 20px
+}
+
+.logo {
+    color: rgb(255, 255, 255);
+}

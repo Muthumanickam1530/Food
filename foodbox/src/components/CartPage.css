@@ -1,0 +1,50 @@
+
+.cart-head {
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.raycolor{
+    color: dimgray;
+    font-size: 12px;
+}
+.vv{
+    color: green;
+    font-weight: 500;
+}
+.carts-price {
+    color: red;
+    font-weight: 600;
+}
+
+.cart-increament {
+
+    border: 1px;
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: dimgrey;
+}
+.cart-name{
+    padding-right: 820px;
+}
+
+.cart-price{
+    padding-right: 820px;
+}
+.cart-decreament {
+    
+   
+    border: 1px;
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: dimgrey;
+}
+
+.cart-span {
+    
+    text-decoration: none !important;
+    font-weight: 500;
+    color: black !important;
+}
