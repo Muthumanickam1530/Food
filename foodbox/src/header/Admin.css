@@ -1,0 +1,40 @@
+th {
+    color: red;
+    font-weight: 600;
+    padding: 10px 65px;
+
+}
+
+.table3 {
+    color: black;
+    font-weight: 500;
+    width: 100px;
+    height: 30px;
+    border-radius: 7px;
+    margin-bottom: 3px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont,
+        'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.table3:hover {
+    background-color: rgba(219, 34, 96, 0.418);
+}
+
+.table4 {
+    margin-left: 3px;
+    color: black;
+    font-weight: 500;
+    width: 30px;
+    height: 30px;
+    border-radius: 7px;
+    margin-bottom: 3px;
+
+}
+
+.table4:hover {
+    background-color: rgba(219, 34, 96, 0.418);
+}
+
+.card-body {
+    margin-left: 10%;
+}

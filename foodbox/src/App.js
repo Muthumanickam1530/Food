@@ -15,7 +15,7 @@ import Practiseredux from './Practiseredux'
 import CartPage from './components/Cartpage'
 import Upload from './Uploadf'
 import GetDelete from "./header/admidCreated"
-
+import  EditBox from "./header/Editfolder"
 const App = () => {
   return (
     <div>
@@ -50,6 +50,7 @@ const App = () => {
           <Route path='/cart' element={<CartPage/>}/>
           <Route path='/demo' element={<Upload/>}/>
           <Route path='/demo2' element={<GetDelete/>}/>
+          <Route path='/demo3/:id' element={< EditBox/>}/>
         </Routes>
         <FooterPage />
       </BrowserRouter>
