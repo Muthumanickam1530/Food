@@ -48,8 +48,19 @@
 }
 
 .vaildbton {
-    width: 300px;
-    height: 40px;
-    margin-left: 80px;
-    margin-top: 50px;
+ background:#ff4b5c;
+border:none;
+padding:12px 30px;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;;
+margin-left: 100px;
+width: 250px;
+height: 45px;
+}
+.vaildbton:hover{
+background:#e63946;
+transform:scale(1.05);
 }

@@ -28,7 +28,7 @@ const HomePage = () => {
                         <li><Link to='/nine'>SANKRANTI</Link></li>
                         <li><Link to='/seven'>PROBIOTIC</Link></li>
                         <li><Link to="/demo">ADMINPAGE</Link></li>
-                        <li><Link to="/logout">logout</Link></li>
+                        <li><Link to="/logout">Logout</Link></li>
                      
                     </ul>
                     <ul className='nav'>

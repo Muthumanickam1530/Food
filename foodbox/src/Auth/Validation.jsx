@@ -98,7 +98,7 @@ const Form = () => {
                 </div>
                 
 
-                <button class=" vaildbton btn btn-primary">submit</button>
+                <button class=" vaildbton btn">submit</button>
 
 
             </form>
