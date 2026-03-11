@@ -1,25 +1,37 @@
-import React, { useEffect } from "react";
+import React from "react";
 import { useNavigate } from "react-router-dom";
+import "./Logout.css";
 
-function Logout() {
+const Logout = () => {
 
   const navigate = useNavigate();
 
-  useEffect(() => {
+  const handleLogout = () => {
 
-    // remove authentication token
-    localStorage.removeItem("token");
+    // remove login data
+    localStorage.removeItem("user");
 
     // redirect to login page
     navigate("/login");
 
-  }, [navigate]);
+  };
 
   return (
-    <div style={{textAlign:"center", marginTop:"100px"}}>
-      <h2>Logging out...</h2>
+    <div className="logout-container">
+
+      <div className="logout-card">
+        <h2>You are logged in</h2>
+
+        <button 
+        className="logout-btn"
+        onClick={handleLogout}>
+          Logout
+        </button>
+
+      </div>
+
     </div>
   );
-}
+};
 
 export default Logout;
